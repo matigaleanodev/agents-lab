@@ -1,13 +1,10 @@
 # Convenciones
 
-Las preferencias portables están en [`instructions/AGENTS.md`](../instructions/AGENTS.md). Se integran al home de Codex; no incluyen rutas privadas ni instrucciones operativas de proyectos particulares.
+Las preferencias portables están en [`instructions/AGENTS.md`](../instructions/AGENTS.md). Se pueden integrar en ambos clientes según [instalación](installation.md); no incluyen rutas privadas ni instrucciones operativas de proyectos particulares.
 
 ## Límites de cada herramienta
 
-- Angular e integración web: `angular-feature`, adaptada a la versión instalada.
-- API nueva o mantenimiento con CDK: `cloud-api`.
-- Migración conservando comportamiento: `api-migration`, con referencia a `cloud-api` para implementación serverless.
-- Arquitectura compleja o revisión independiente: rol correspondiente, cuando se solicite delegación.
+Elegí por resultado según el [catálogo](skills.md). Usá el procedimiento técnico del proyecto para la implementación y reservá las referencias para variantes que cambien el trabajo.
 
 Las skills no instalan dependencias ni autorizan cambios externos por el hecho de ser invocadas. Las aprobaciones existentes siguen siendo válidas dentro de su alcance.
 
@@ -25,7 +22,7 @@ Esta convención es propia de Agent Lab; no cambia la política Git de los proye
 
 Usá validación explícita, errores consistentes y logs útiles sin datos sensibles. Separá negocio de integraciones cuando aporte claridad; no impongas NestJS a handlers Lambda ni contenedores si no hacen falta.
 
-Para Ionic, preferí Capacitor y plugins oficiales, sin incorporar Cordova. Para Angular Native, comprobá versión, runtime y madurez de APIs: no presupongas equivalencia con Angular web. Una funcionalidad nativa fuera del alcance de `angular-feature` necesita análisis específico en el proyecto.
+Para Ionic, preferí Capacitor y plugins oficiales, sin incorporar Cordova. Para Angular Native, comprobá versión, runtime y madurez de APIs: no presupongas equivalencia con Angular web. Una funcionalidad nativa fuera del alcance de `frontend-engineering` necesita análisis específico en el proyecto.
 
 ## Documentación
 

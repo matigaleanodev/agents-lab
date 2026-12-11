@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisión de requisitos"
+  short_description: "Requisitos con fuentes y decisiones pendientes"
+  default_prompt: "Usá $requirements-review para contrastar este pedido con el contrato vigente."

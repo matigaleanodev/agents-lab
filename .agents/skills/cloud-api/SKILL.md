@@ -33,8 +33,6 @@ Inspeccioná la aplicación CDK antes de ejecutar `synth`: evitá lookups, resol
 
 Los smoke tests deben tener destino y efectos explícitos. No uses producción ni integraciones reales si no están autorizadas. Una síntesis correcta no prueba el runtime ni sus integraciones.
 
-## Operaciones AWS
-
-No ejecutes deploy, bootstrap, creación, modificación o destrucción de recursos como verificación automática sin autorización. Antes de una mutación autorizada, verificá identidad con `aws sts get-caller-identity --profile PROFILE`, cuenta y rol esperados; usá perfil y región explícitos. Aplicá las reglas de acceso del proyecto, incluidas permission boundaries y roles de ejecución; no eludas sus restricciones mediante CI/CloudFormation ni eleves permisos después de un `AccessDenied`.
+Mantené la verificación local. Deploy, bootstrap y otras mutaciones AWS requieren autorización aplicable. Si la tarea incluye preparar o ejecutar operaciones AWS, consultá [operaciones AWS](references/aws-operations.md).
 
 Entregá cambios, verificaciones y limitaciones concretas. Conservá evidencia operativa en archivos locales ignorados, no en documentación pública.

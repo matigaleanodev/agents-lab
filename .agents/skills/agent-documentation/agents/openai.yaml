@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentación para agentes"
+  short_description: "Cambios mínimos en instrucciones y referencias"
+  default_prompt: "Usá $agent-documentation para resolver la duplicación en estas instrucciones con un cambio mínimo."

@@ -20,11 +20,7 @@ Reutilizá la arquitectura y validadores instalados. Confirmá sintaxis o capaci
 - Cuando CI habilita una entrega, comprobá que su resultado corresponde al repositorio y SHA exactos que se entregan, no solo a un nombre de rama o al último run verde. Si hay jobs de empaquetado, preparación y ejecución, conservá la procedencia e integridad de artifacts y la misma revisión entre ellos; no reconstruyas silenciosamente en el job privilegiado.
 - Revisá condiciones de despliegue, environments y protecciones existentes. Evaluá concurrencia/cancelación según efectos: cancelar un despliegue activo puede dejarlo incompleto. Evitá jobs, instalaciones globales y verificaciones redundantes; considerá tiempo y costo.
 
-## AWS y OIDC
-
-Inspeccioná roles, trust policies, permisos y permission boundaries disponibles sin extraer secretos. Preferí OIDC a credenciales AWS estáticas cuando sea adecuado; comprobá `aud` y `sub` restringidos al repositorio y rama o environment previstos. `id-token: write` habilita solicitar el token, no define los permisos AWS; concedelo solo al job que lo necesita.
-
-No asumas cuenta, región, rol ni acceso. Respetá IAM y boundaries existentes; si faltan datos, identificá lo pendiente. Una permission boundary limita permisos y no los concede: revisá también políticas efectivas, `iam:PassRole`, roles de ejecución y posibles elevaciones indirectas. Preparar YAML no autoriza modificar IAM, configurar el proveedor OIDC ni desplegar.
+Si el workflow autentica contra AWS, consultá [AWS y OIDC](references/aws-oidc.md).
 
 ## Validación y entrega
 

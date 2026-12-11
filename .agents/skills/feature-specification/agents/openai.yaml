@@ -1,0 +1,4 @@
+interface:
+  display_name: "Especificación de funcionalidades"
+  short_description: "Criterios de aceptación trazables a fuentes"
+  default_prompt: "Usá $feature-specification para especificar este cambio con criterios trazables y pendientes explícitos."
