@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentación para agentes"
+  short_description: "Documentación operativa breve y verificable"
+  default_prompt: "Usá $writing-for-agents para revisar estas instrucciones y reducir lecturas redundantes."

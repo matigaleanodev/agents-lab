@@ -1,6 +1,6 @@
 ---
 name: workspace-management
-description: Consultar y mantener documentación operativa privada de proyectos en un workspace existente, incluyendo roadmaps, migraciones y handoffs. Usar para seguimiento significativo; no para documentación técnica pública ni resúmenes de cambios triviales.
+description: Consultar y mantener documentación operativa privada de proyectos en un workspace existente, para seguimiento significativo, migraciones o continuidad de sesiones. Omitir en documentación técnica pública o cambios triviales.
 ---
 
 # Documentación operativa del workspace
@@ -15,10 +15,10 @@ Leé también el README del workspace y las instrucciones del proyecto. Comprob�
 
 ## Actualizar lo afectado
 
-1. Buscá documentos del proyecto en las ubicaciones existentes. Según las políticas locales, priorizá `roadmap/` para planificación/progreso, `roadmap/archive/` para planes cerrados, `Docs/operations/` para operación, `Docs/handoffs/` para continuidad y `Docs/project-overviews/` para coordinación. Las instrucciones locales determinan ubicación, formato e idioma.
+1. Buscá documentos del proyecto en las ubicaciones existentes. Usá las ubicaciones, el formato y el idioma indicados por las instrucciones locales para planificación vigente y archivada, operación, continuidad y coordinación entre proyectos.
 2. Seguí los enlaces del índice y el roadmap vigente hacia decisiones, contexto operativo o handoffs solo cuando ayuden al cambio. Leé el estado actual y contrastalo con evidencia de esta tarea. Diferenciá implementación, destino decidido e historial reemplazado; ante contradicciones, buscá la decisión que sustituye a la anterior y contrastá código/configuración. Si no se puede resolver, registrá la incertidumbre; autorizaciones históricas no autorizan acciones nuevas.
 3. Determiná qué cambió realmente y editá solo los documentos afectados, reutilizando los existentes. Conservá historia y procedencia relevantes; no reorganices directorios ni generes todos los tipos de documento.
-4. Registrá lo necesario para continuar: estado y pendientes de una funcionalidad; etapa, validaciones, riesgos, recuperación y próximos pasos de una migración; versión/commit, ambiente, resultado e incidentes de un despliegue autorizado. Para cerrar sesiones, registrá solo avances o bloqueos significativos.
+4. Registrá lo necesario para continuar: estado y pendientes de una funcionalidad; etapa, validaciones, riesgos, recuperación y próximos pasos de una migración; versión/commit, ambiente, resultado e incidentes de un despliegue autorizado. Para un handoff, incluí objetivo, estado de los repositorios, verificaciones y resultados, pendientes y próximo paso. Enlazá las fuentes existentes. Si el registro pertinente ya contiene esos datos, actualizalo según las reglas locales.
 5. Resolvé la raíz Git dueña desde el directorio del archivo, no solo desde el checkout inicial; comprobá tracking e ignores allí y en el workspace. Un archivo ignorado en un proyecto no pasa a ser automáticamente contenido del workspace. Revisá el diff y el tracking en esa raíz. Informá rutas modificadas, evidencia utilizada y pendientes; no dupliques el historial de Git ni registres resultados no confirmados.
 
 ## Límites

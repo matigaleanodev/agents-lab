@@ -1,6 +1,6 @@
 ---
 name: angular-feature
-description: Implementar o modificar funcionalidades Angular existentes o nuevas, incluyendo componentes, estado, formularios, rutas e integración HTTP. Adaptar el trabajo a la versión y patrones reales del proyecto; no usar para una API backend ni para migraciones completas del framework.
+description: Implementar o modificar funcionalidades Angular existentes o nuevas, incluyendo componentes, estado, formularios, rutas e integración HTTP. Ajustar a la versión real; omitir para erratas, backend aislado o migraciones del framework.
 ---
 
 # Funcionalidades Angular
@@ -19,7 +19,7 @@ Para un cambio trivial, resolvé directamente con una comprobación específica.
 - Preferí `@if`, `@for`, `@switch` y `@let` cuando estén disponibles. Mantené templates simples, claves de seguimiento estables y pipes desde el template.
 - En Angular web/Ionic, integrá APIs con `HttpClient`, tipos y manejo de errores coherentes con el repo. Evitá suscripciones manuales innecesarias y limpiá recursos según el ciclo de vida.
 - Conservá el modelo de formularios y estado adoptado; usá formularios reactivos cuando correspondan, con validación, estados de carga/error y feedback accesible. Reutilizá servicios de página para coordinar flujos y servicios de dominio para validar/persistir cuando el proyecto ya los separe. Conservá rutas y contratos fuera del alcance.
-- En Ionic, respetá Capacitor y los plugins oficiales existentes; no incorpores Cordova. En Angular Native, comprobá versiones de Angular, paquetes nativos y Expo, APIs y madurez en documentación oficial vigente antes de implementar. Usá componentes, eventos, accesibilidad y estilos del runtime nativo; no traslades DOM, APIs de navegador ni componentes Ionic por analogía. Conservá persistencia offline y su recuperación si existen; una actualización del framework es un alcance separado.
+- Para Ionic o Angular Native, consultá [runtimes móviles](references/mobile.md).
 
 ## Verificación y entrega
 

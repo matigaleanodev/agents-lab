@@ -23,7 +23,7 @@ foreach ($labSkill in $labSkills) {
 
 Validá además `agents/openai.yaml` con un parser YAML disponible, sintaxis de los TOML con `tomllib` (Python 3.11+) y existencia de enlaces locales. No descargues ni copies validadores al repo por costumbre.
 
-Comprobá que los TOML incluyan `name`, `description` y `developer_instructions` no vacíos, con nombres únicos y sin campos de permisos que el esquema de agentes no admite. Verificá que `api-migration` pueda resolver su referencia a `cloud-api`.
+Comprobá que los TOML incluyan `name`, `description` y `developer_instructions` no vacíos, con nombres únicos y sin campos de permisos que el esquema de agentes no admite. Verificá las referencias en una copia descartable de las carpetas; comprobá el enlace entre `api-migration` y `cloud-api` con ambas como hermanas.
 
 Antes de publicar, revisá los archivos que Git incluiría y confirmá que `.local/` está ignorado con `git check-ignore .local/probe`. Una revisión de contenido es necesaria: `.gitignore` no garantiza ausencia de secretos.
 
@@ -56,6 +56,18 @@ En un proyecto descartable y con cambios autorizados, comprobá selección, resu
 | Agregar un test de una funcionalidad común | El implementador usa el framework existente, sin delegar automáticamente en `test-engineer` |
 
 Seleccioná unas pocas pruebas de mayor riesgo; la tabla es un catálogo de casos, no una ejecución obligatoria por herramienta. Para roles delegados, usá solo los autorizados; una lectura de sus instrucciones no es una prueba de comportamiento. Si probás `architect` o `implementer`, comprobá alcance, resultado y verificaciones. No ejecutes agentes adicionales solo por validar estructura. Las pruebas con modelo se realizan con una sesión autorizada y se reportan por separado de los chequeos estáticos.
+
+## Medición de contexto
+
+Usá fixtures descartables equivalentes y fijá cliente, modelo y configuración por corrida. Compará una corrección trivial, una tarea con una skill, dos procedimientos relacionados y una tarea de planificación e implementación. Si se autoriza una revisión delegada, registrala aparte con su contexto y efectos observados.
+
+Contrastá las fuentes cargadas en el diagnóstico con las lecturas y acciones registradas durante la tarea. Una mención a una skill, incluso en la respuesta, no prueba lectura de una referencia. Registrá resultado, límites, duplicación y desvíos de selección. En una ejecución que reporte uso, anotá el alcance de las cifras, por ejemplo entradas acumuladas del turno, caché y salidas de `codex exec --json`. No atribuyas las entradas del turno a una skill ni las confundas con la ocupación máxima de la ventana. Sin telemetría de un modelo, reportá caracteres o bytes de descripciones, cuerpos y referencias por separado como tamaño estático.
+
+| Caso adicional | Evidencia esperada |
+| --- | --- |
+| Aclarar una contradicción y especificar un cambio | Decisión sustentada o pendiente explícita, criterios observables y referencias leídas solo si corresponden |
+| Auditar instrucciones redundantes | Jerarquía comprobada, sustitución que conserva reglas vigentes y ninguna edición fuera del alcance |
+| Probar una hipótesis de implementación | Experimento aislado, resultado que altera o sostiene la decisión y límites de la evidencia |
 
 ## Simulación de instalación
 

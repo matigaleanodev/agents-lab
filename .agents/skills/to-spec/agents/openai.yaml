@@ -1,0 +1,4 @@
+interface:
+  display_name: "Especificación de cambios"
+  short_description: "Especificaciones con criterios verificables"
+  default_prompt: "Usá $to-spec para especificar este cambio y definir cómo verificarlo."

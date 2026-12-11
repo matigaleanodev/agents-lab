@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prototipos descartables"
+  short_description: "Experimentos locales con criterio de decisión"
+  default_prompt: "Usá $prototype para probar esta hipótesis con un experimento aislado."

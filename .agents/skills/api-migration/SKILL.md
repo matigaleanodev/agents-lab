@@ -23,7 +23,7 @@ Definí estrategia de paridad, datos e integraciones, criterios de aceptación p
 
 Creá o reutilizá el destino según el alcance autorizado. Configurá TypeScript y CDK con las convenciones del proyecto, migrá negocio a handlers y conservá contratos. Definí configuración y referencias a secretos sin extraer valores privados.
 
-Para implementar la API e infraestructura, consultá [cloud-api](../cloud-api/SKILL.md) cuando esté disponible; comparte los criterios serverless y de validación. Si no está instalada, aplicá la documentación del proyecto y la referencia oficial de CDK; no afirmes haberla ejecutado.
+Para implementar la API e infraestructura, consultá [cloud-api](../cloud-api/SKILL.md) si el enlace local resuelve. Si se instaló en otro alcance, buscá `$cloud-api` entre las skills disponibles. Si falta, aplicá la documentación del proyecto y la referencia oficial de CDK.
 
 No alteres ni elimines la infraestructura anterior. No actives integraciones con efectos reales solo para completar tests. Si una dependencia necesaria aún no está integrada, conservá un rechazo explícito antes de escribir; no simules éxito con no-ops ni desactives compensación/limpieza para cerrar una fase.
 
@@ -31,7 +31,7 @@ No alteres ni elimines la infraestructura anterior. No actives integraciones con
 
 Compará implementación original y destino mediante tests de contrato y casos representativos: éxito, errores, límites, autenticación y serialización. Incluí integraciones solo con entorno y efectos autorizados. No dupliques matrices ya cubiertas sin cambios relevantes.
 
-Validá build, tests y plantilla CDK local con revisión de recursos y permisos. Prepará smoke tests con resultados esperados; el despliegue exitoso no demuestra paridad ni valida el cambio de tráfico.
+Para diseñar y ejecutar la comparación HTTP, podés usar `$api-contract-testing` si está disponible. En una fase que verifica la implementación, validá build, tests y plantilla CDK. Revisá recursos, permisos y empaquetado; antes de sintetizar localmente, comprobá que no se ejecuten lookups ni efectos remotos. Si `cloud-api` está disponible, reutilizá sus criterios de verificación. Prepará smoke tests con resultados esperados; el despliegue exitoso no demuestra paridad ni valida el cambio de tráfico.
 
 ## 5. Preparación del cambio productivo
 

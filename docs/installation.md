@@ -12,7 +12,7 @@ Estos pasos modifican configuración fuera del repo: ejecutalos solo después de
 
 `CODEX_HOME` usa `~/.codex` por defecto; las skills personales usan el home del usuario, no se trasladan automáticamente al cambiar `CODEX_HOME`. Windows suele usar `$env:USERPROFILE` y WSL el home Linux. Elegí el host que ejecuta el cliente, aunque el repo viva en WSL. Revisá [rutas oficiales](codex-reference.md).
 
-Abrir Agent Lab permite descubrir sus herramientas en ese proyecto. Para otros repos, elegí instalación personal o local; evitá duplicados del mismo nombre.
+Abrir Agent Lab permite descubrir sus herramientas en ese proyecto. Para otros repos, elegí instalación personal o local; evitá duplicados del mismo nombre. Copiá cada carpeta de skill completa, incluidas sus referencias. Si usás `api-migration` junto con `cloud-api`, ubicá ambas en la misma raíz de skills para conservar el enlace relativo. La [instalación parcial](skills.md#descubrimiento-e-instalación-parcial) contempla otros casos.
 
 ## Preparar y simular en PowerShell
 

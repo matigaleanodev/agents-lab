@@ -4,10 +4,7 @@ Las preferencias portables están en [`instructions/AGENTS.md`](../instructions/
 
 ## Límites de cada herramienta
 
-- Angular e integración web: `angular-feature`, adaptada a la versión instalada.
-- API nueva o mantenimiento con CDK: `cloud-api`.
-- Migración conservando comportamiento: `api-migration`, con referencia a `cloud-api` para implementación serverless.
-- Arquitectura compleja o revisión independiente: rol correspondiente, cuando se solicite delegación.
+Elegí por resultado según el [catálogo](skills.md). Usá el procedimiento técnico del proyecto para la implementación y reservá las referencias para variantes que cambien el trabajo.
 
 Las skills no instalan dependencias ni autorizan cambios externos por el hecho de ser invocadas. Las aprobaciones existentes siguen siendo válidas dentro de su alcance.
 
