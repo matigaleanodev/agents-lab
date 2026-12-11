@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retrospectiva de ingeniería"
+  short_description: "Aprendizajes respaldados y mejoras verificables"
+  default_prompt: "Usá $engineering-retrospective para evaluar esta entrega y proponer una mejora verificable."

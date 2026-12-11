@@ -1,4 +1,0 @@
-interface:
-  display_name: "Aclaración de requisitos con fuentes"
-  short_description: "Aclarar requisitos con evidencia del proyecto"
-  default_prompt: "Usá $grill-with-docs para aclarar estos requisitos y señalar qué decisiones faltan."

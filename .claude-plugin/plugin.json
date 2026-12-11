@@ -1,0 +1,5 @@
+{
+  "name": "agent-lab",
+  "description": "Skills de ingeniería de Agent Lab",
+  "skills": "./.agents/skills/"
+}

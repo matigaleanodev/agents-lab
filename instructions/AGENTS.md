@@ -14,4 +14,4 @@
 - No despliegues ni ejecutes operaciones destructivas sin autorización. No instales configuración global ni sobrescribas archivos existentes sin autorización.
 - Limitá este entorno a proyectos personales; no copies código, configuración o datos de empleadores. No versiones secretos ni los expongas en logs.
 - Usá skills especializadas cuando correspondan y estén disponibles. Leé solo las referencias necesarias; evitá verificaciones repetidas y análisis completos para cambios triviales.
-- No ejecutes subagentes por defecto ni delegues tareas triviales. Delegá solo ante un pedido o instrucciones aplicables que soliciten hacerlo; no asumas ahorro de tokens.
+- No ejecutes subagentes por defecto ni delegues tareas triviales. Delegá solo ante un pedido o instrucciones aplicables que soliciten hacerlo. Si una herramienta falla y no hay autorización para delegar, reportá el límite o usá una alternativa permitida.

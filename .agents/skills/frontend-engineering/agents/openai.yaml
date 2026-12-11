@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ingeniería de frontend"
+  short_description: "Cambios de frontend con foco en Angular"
+  default_prompt: "Usá $frontend-engineering para corregir este flujo y verificar el comportamiento afectado."

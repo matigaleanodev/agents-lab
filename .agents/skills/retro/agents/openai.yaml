@@ -1,4 +1,0 @@
-interface:
-  display_name: "Retrospectiva técnica"
-  short_description: "Retrospectivas con propuestas verificables"
-  default_prompt: "Usá $retro para analizar qué ocurrió y proponer una mejora medible."

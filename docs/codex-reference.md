@@ -16,7 +16,7 @@ Las rutas de autoría son `.agents/skills/` en el repo y `~/.agents/skills/` par
 
 ## Agentes
 
-Los clientes locales actuales admiten archivos TOML independientes en `.codex/agents/` o `$CODEX_HOME/agents/`, con `name`, `description` y `developer_instructions`. Pueden fijar modelo, esfuerzo, resumen, verbosidad y desactivar capacidades admitidas; Agent Lab conserva herencia del padre.
+Los clientes locales actuales admiten archivos TOML independientes en `.codex/agents/` o `$CODEX_HOME/agents/`, con `name`, `description` y `developer_instructions`. Pueden fijar modelo, esfuerzo, resumen, verbosidad y desactivar capacidades admitidas; Agent Lab fija modelo y esfuerzo por perfil según [la política compartida](model-selection.md). El proveedor y los permisos se heredan del padre.
 
 Delegar crea otro contexto y consume trabajo adicional. Requiere un pedido o instrucciones aplicables que soliciten delegación. Los agentes heredan permisos, proveedor y MCP; un campo de sandbox dentro de su TOML no crea permisos propios. [Subagentes y esquema oficial](https://learn.chatgpt.com/docs/agent-configuration/subagents).
 

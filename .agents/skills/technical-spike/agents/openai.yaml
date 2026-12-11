@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experimento técnico acotado"
+  short_description: "Ensayos descartables con criterio de decisión"
+  default_prompt: "Usá $technical-spike para probar esta hipótesis con un experimento local aislado."
